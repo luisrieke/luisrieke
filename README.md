@@ -19,4 +19,4 @@
 - 🍪 2023 Product Owner at [Usercentrics](https://usercentrics.com/), consent management platform (data privacy)
 - 🛁 2021 React Developer and then Junior Product Manager at [Finn](https://meinfinn.de/) (which is part of [Europace](https://europace.de/)), property financing platform
 - 🌱 2020 Product Manager [Venture Capitol](https://venturecapitol.de/), founder platform for German startups, university project, now [Starthilfe App](https://starthilfe.app/), winning a big [Google hackathon](https://cloud.google.com/blog/products/serverless/serverless-hackathon-winners-announced) with this
-- 🐿️ 2017 Tech Support at [Searchmetrics](https://www.searchmetrics.com/), SEO software and comprehensive SEO data repositories, was sold to Conductor, was sold to Meta
+- 🐿️ 2017 Tech Support at [Searchmetrics](https://www.searchmetrics.com/), SEO software and comprehensive SEO data repositories, which was sold to Conductor, was sold to Meta in 2026
