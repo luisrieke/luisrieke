@@ -1,5 +1,6 @@
 ### Hi there 👋
 
+- 🛎️ hotel websites with [Hotel Agentur](https://hotel-agentur.com/) and phone AI and Whatsapp AI for hotels with [Pip](https://callpip.ai/)
 - 🙇🏻‍♂️ design and development stuff with [Spacifik](https://spacifik.de/) since 2018
 - 🎓 I studied Computer Science with a focus on web development at the [Berlin University of Applied Sciences and Technology](https://www.bht-berlin.de/b-mi)
 - 🥬 Built a little cooking app: [lystl](https://lystl.com/), 15k active users
