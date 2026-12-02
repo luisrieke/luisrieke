@@ -15,7 +15,7 @@
 ## Employers
 
 - 🇫🇷 2026 Founder in Residence at [Station F](https://stationf.co/) with [Pioneers](https://thepioneer.vc/)
-- 💸 2024 Senior Product Manager at [Finanzguru](https://finanzguru.de/), financial assistant App, responsible for the premium subscriptions and for launching the [Split App](https://split.finanzguru.de) for shared group expsenses - App Store ⌀ 4.8 stars with 1,176 reviews, Play Store ⌀ 4.8 stars with 678 reviews (by May 2026), focus on organic growth
+- 💸 2024 Senior Product Manager at [Finanzguru](https://finanzguru.de/), financial assistant App, responsible for the premium subscriptions and for launching the [Split App](https://split.finanzguru.de) for shared group expsenses - App Store ⌀ 4.8 stars with 1,176 reviews, Play Store ⌀ 4.8 stars with 678 reviews (by May 2026), focus on organic growth, now at 150k installs
 - 🍪 2023 Product Owner at [Usercentrics](https://usercentrics.com/), consent management platform (data privacy)
 - 🛁 2021 React Developer and Junior Product Manager at [Finn](https://meinfinn.de/) (which is part of [Europace](https://europace.de/)), property financing platform
 - 🌱 2020 Product Manager [Venture Capitol](https://venturecapitol.de/), founder platform for German startups, now [Starthilfe App](https://starthilfe.app/)
